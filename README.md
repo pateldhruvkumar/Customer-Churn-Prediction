@@ -49,7 +49,7 @@ Random forest had the highest accuracy, but logistic regression caught 78% of ch
 ## How to run
 
 1. Download `WA_Fn-UseC_-Telco-Customer-Churn.csv` from the Kaggle link above
-2. Open `telco_churn.ipynb` in Google Colab or Jupyter
+2. Open `Customer_Churn_Prediction.ipynb` in Google Colab or Jupyter
 3. Upload the CSV and run all cells
 
 ## Tools
